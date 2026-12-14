@@ -157,7 +157,7 @@ document.getElementById('cf').innerHTML=c;
 
 const q=new URLSearchParams(location.search);
 if(q.get('fundo')==='0')document.body.classList.add('nobg');
-const secs=Math.max(4,+q.get('tempo')||10);
+const secs=Math.max(3,+q.get('tempo')||6);
 const sc=['s1','s3','s2'].map(x=>document.getElementById(x));let k=0;
 setInterval(()=>{sc[k].classList.remove('on');k=(k+1)%sc.length;void sc[k].offsetWidth;sc[k].classList.add('on')},secs*1000);
 }
