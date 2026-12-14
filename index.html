@@ -142,7 +142,7 @@ const meta=`<div class="cb">${sp('SOUL KING','#ffe08a','left:18%;top:2%;width:64
 const vip=`<div class="cb">${sp('FINAL MOON FANG','#b15cff','left:-3%;top:4%;width:52%')}${sp('NUMBER ONE HERO','#4ee6ff','right:-5%;top:8%;width:55%')}${sp('CRIMSON LIONESS','#ff6a2a','left:21%;top:30%;width:58%')}</div>`;
 const combos=[
  {n:'COMBO META',inc:'SOUL KING + 3 SECRETOS',p:'22,99',t:'COMBO',c:'t-div',g:'#ffd36b',html:meta},
- {n:'COMBO VIP',inc:'3 SECRETOS',p:'5,00',t:'COMBO',c:'t-sec',g:'#ff4f8f',html:vip}
+ {n:'COMBO VIP',inc:'3 SECRETOS',p:'4,99',t:'COMBO',c:'t-sec',g:'#ff4f8f',html:vip}
 ];
 document.getElementById('cmb').innerHTML=combos.map((it,i)=>`<div class="card" style="--i:${i};--glow:${it.g}"><div class="tag ${it.c}">${it.t}</div><div class="pic"><div class="in">${it.html}</div></div><div class="name">${it.n}</div><div class="inc">${it.inc}</div><div class="price">${it.p}</div></div>`).join('');
 document.getElementById('shop').innerHTML=items.map((it,i)=>`<div class="card" style="--i:${i};--glow:${it.g}"><div class="tag ${it.c}">${it.t}</div><div class="pic"><div class="in"><img alt="" src="${it.img}"></div></div><div class="name">${it.n}</div><div class="price">${it.p}</div></div>`).join('');
